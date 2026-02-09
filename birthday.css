@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background: url("https://images.unsplash.com/photo-1519681393784-d120267933ba") center/cover no-repeat;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    overflow: hidden;
+}
+
+/* Dark cinematic overlay */
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(0,0,0,0.4), rgba(0,0,0,0.9));
+    z-index: 1;
+}
+
+/* Main container */
+.container {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Intro line */
+.intro {
+    font-size: 18px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+    opacity: 0;
+    animation: fadeIn 2s forwards;
+}
+
+/* Main title */
+.title {
+    font-family: 'Cinzel', serif;
+    font-size: 70px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    animation: zoomIn 2s ease forwards;
+}
+
+.title span {
+    color: gold;
+    text-shadow: 0 0 20px gold;
+}
+
+/* Name */
+.name {
+    font-size: 30px;
+    margin-top: 10px;
+    letter-spacing: 3px;
+    animation: slideUp 2s ease forwards;
+}
+
+/* Message text */
+.message {
+    font-size: 20px;
+    margin-top: 30px;
+    line-height: 1.8;
+    opacity: 0;
+    animation: fadeIn 3s forwards;
+    animation-delay: 1.5s;
+}
+
+.sub-message {
+    font-size: 18px;
+    margin-top: 15px;
+    opacity: 0;
+    animation: fadeIn 3s forwards;
+    animation-delay: 2.5s;
+}
+
+/* Movie credits */
+.credits {
+    position: absolute;
+    bottom: 30px;
+    font-size: 14px;
+    letter-spacing: 2px;
+    opacity: 0.7;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(40px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+.photo-frame {
+    margin-top: 25px;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid gold;
+    box-shadow: 0 0 30px gold, 0 0 60px rgba(255,215,0,0.6);
+    animation: photoReveal 2.5s ease forwards;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Cinematic reveal animation */
+@keyframes photoReveal {
+    from {
+        opacity: 0;
+        transform: scale(0.6);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+h3{
+    color:rgb(218, 32, 190)
+}
